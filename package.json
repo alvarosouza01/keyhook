@@ -1,0 +1,44 @@
+{
+  "name": "keyhook",
+  "version": "1.0.0",
+  "private": true,
+  "description": "The open-source ManyChat alternative for Instagram. Comment to DM automation, self-hosted on the free plans of Vercel and Supabase. Works with new Meta apps (Unified login).",
+  "license": "MIT",
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start"
+  },
+  "dependencies": {
+    "@supabase/supabase-js": "^2.119.2",
+    "next": "16.4.6",
+    "react": "19.3.0",
+    "react-dom": "19.3.0"
+  },
+  "devDependencies": {
+    "@types/node": "^20",
+    "@types/react": "^19",
+    "@types/react-dom": "^19",
+    "typescript": "^5"
+  },
+  "keywords": [
+    "instagram",
+    "automation",
+    "manychat",
+    "manychat-alternative",
+    "comment-to-dm",
+    "instagram-dm",
+    "instagram-automation",
+    "instagram-api",
+    "auto-dm",
+    "dm-automation",
+    "meta-graph-api",
+    "unified-login",
+    "self-hosted",
+    "open-source",
+    "nextjs",
+    "supabase",
+    "vercel"
+  ],
+  "homepage": "https://github.com/alvarosouza01/keyhook"
+}
