@@ -26,7 +26,7 @@ You will go back and forth between four sites: Supabase, Meta, Vercel and your I
    - If it is not there, click **Add** and connect it.
    - If it shows **Login needed**, click it and log in to Instagram. Until you do, apps cannot get access to the account.
 
-<!-- docs/images/00-instagram-in-portfolio.png -->
+![Instagram account inside the business portfolio](images/00-instagram-in-portfolio.png)
 
 ## 1. Supabase
 
@@ -36,7 +36,7 @@ You will go back and forth between four sites: Supabase, Meta, Vercel and your I
    - **Data API**: copy the project URL, without `/rest/v1/`. This is `SUPABASE_URL`, for example `https://abcdefgh.supabase.co`.
    - **API Keys**: under **Secret keys**, copy the key that starts with `sb_secret_`. This is `SUPABASE_SECRET_KEY`. Do not use the publishable key.
 
-<!-- docs/images/01-supabase-keys.png -->
+![Supabase API keys page](images/01-supabase-keys.png)
 
 ## 2. The Meta app
 
@@ -48,7 +48,7 @@ You will go back and forth between four sites: Supabase, Meta, Vercel and your I
 4. **Business:** select your business portfolio.
 5. **Requirements** and **Overview:** check and click **Create app**. Meta may ask for your Facebook password.
 
-<!-- docs/images/02-use-case.png -->
+![Choosing the Instagram use case](images/02-use-case.png)
 
 When you open the use case, Meta shows: *"API setup with Instagram login is not available for newer apps. Your app uses API setup with Unified login instead."* That is expected. Keyhook is built for Unified login.
 
@@ -64,7 +64,7 @@ When you open the use case, Meta shows: *"API setup with Instagram login is not 
 
 Do this before the next step. Otherwise the permissions list in the login configuration is empty.
 
-<!-- docs/images/03-permissions.png -->
+![Permissions in the use case](images/03-permissions.png)
 
 ### 2.3 Create the login configuration
 
@@ -76,7 +76,7 @@ Do this before the next step. Otherwise the permissions list in the login config
 6. **Permissions:** select the three from 2.2.
 7. Click **Create** and copy the **Configuration ID**. This is `META_LOGIN_CONFIG_ID`.
 
-<!-- docs/images/04-configuration.png -->
+![Facebook Login for Business configuration](images/04-configuration.png)
 
 ### 2.4 App ID and secret
 
@@ -130,7 +130,7 @@ using your real address, and **Save changes**.
 4. Click **Verify and save**. A green check means Meta reached Keyhook.
 5. In the list of fields, subscribe to **comments**. You can also subscribe to **messages** and **messaging_postbacks**, which future versions will use.
 
-<!-- docs/images/05-webhook.png -->
+![Webhook callback and comments subscription](images/05-webhook.png)
 
 ### 4.3 App settings
 
